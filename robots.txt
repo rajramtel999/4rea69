@@ -1,0 +1,19 @@
+User-agent: *
+Allow: /
+
+# Private / account-only pages
+Disallow: /dashboard
+Disallow: /notifications
+Disallow: /owner
+Disallow: /mod
+Disallow: /members
+Disallow: /member/
+Disallow: /auth-callback
+
+# Backend API
+Disallow: /api/
+
+# Error page
+Disallow: /404.html
+
+Sitemap: https://4rea69.me/sitemap.xml
